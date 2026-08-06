@@ -1,0 +1,14 @@
+{
+  "name": "ai-vetcare-news-bot",
+  "version": "1.0.0",
+  "description": "Researches recent AI + veterinary care developments via Claude's web search, then creates a Google Doc digest and shares it to your Gmail. Runs on a schedule via Render Cron Job.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "googleapis": "^144.0.0"
+  }
+}

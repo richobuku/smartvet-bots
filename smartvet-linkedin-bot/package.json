@@ -1,0 +1,14 @@
+{
+  "name": "smartvet-linkedin-bot",
+  "version": "1.0.0",
+  "description": "Reads recent SmartVet Africa Drive updates, drafts a LinkedIn post in brand voice, writes it to a Google Doc. Runs on a schedule via Render Cron Job.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "googleapis": "^144.0.0"
+  }
+}
